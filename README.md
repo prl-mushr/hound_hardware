@@ -3,6 +3,16 @@
 
 ## [Bill of materials](https://docs.google.com/spreadsheets/d/12jod9aALWGB2n3a47guYzTRTLul8M2QtT9iCGtkBhws/edit?usp=sharing)
 
+## Assembly videos
+The videos follow the written build steps. The HOUND and the MuSHR V4 differ (receiver, buck converters, Pixracer, GPS), so use the one for your car. They do not show the motor replacement: follow [Brushed motor removal](https://mushr.io/hardware/build_instructions/#brushed-motor-removal) and [Brushless motor installation](https://mushr.io/hardware/build_instructions/#brushless-motor-installation) for that.
+
+The previews below are sped up. Click one to download the full video.
+
+| HOUND (5:33) | MuSHR V4 (4:32) |
+|:---:|:---:|
+| [![HOUND assembly video](content/videos/hound_preview.gif)](content/videos/hound_assembly.mp4?raw=true) | [![MuSHR V4 assembly video](content/videos/mushr_v4_preview.gif)](content/videos/mushr_v4_assembly.mp4?raw=true) |
+| Steps below | [Written steps](MuSHR_V4_instructions.md) |
+
 ## Build steps:
 The build steps are divided into 2 parts:
 1. Setting up the computers -- flashing Jetpack and the ardupilot board
